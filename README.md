@@ -179,17 +179,14 @@ Customer-Churn-Analysis/
 
 ## Churn Distribution
 
-![Churn Distribution](images/churn_distribution.png)
+![Churn Distribution](churn_distribution.png)
 
 
-## Contract vs Churn
-
-![Contract vs Churn](images/contract_vs_churn.png)
 
 
 ## Monthly Charges vs Churn
 
-![Monthly Charges](images/monthly_charges_churn.png)
+![Monthly Charges](monthly_charges.png)
 
 ---
 
