@@ -151,3 +151,63 @@ Based on analysis:
 ---
 
 # Project Structure
+
+Customer-Churn-Analysis/
+
+│
+├── Customer_Churn_Analysis.ipynb
+├── telecom_churn.csv
+├── telecom_churn_cleaned.csv
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+├── images/
+│ ├── churn_distribution.png
+│ ├── contract_vs_churn.png
+│ ├── tenure_distribution.png
+│ ├── monthly_charges_churn.png
+│ ├── payment_method_churn.png
+│ ├── tech_support_churn.png
+│ ├── internet_service_churn.png
+│ └── top_churn_reasons.png
+
+
+---
+
+# Sample Visualizations
+
+## Churn Distribution
+
+![Churn Distribution](images/churn_distribution.png)
+
+
+## Contract vs Churn
+
+![Contract vs Churn](images/contract_vs_churn.png)
+
+
+## Monthly Charges vs Churn
+
+![Monthly Charges](images/monthly_charges_churn.png)
+
+---
+
+# Future Improvements
+
+Future enhancements:
+
+- Build a machine learning churn prediction model
+- Apply feature engineering techniques
+- Compare classification algorithms
+- Deploy churn prediction dashboard
+- Automate customer risk scoring
+
+---
+
+# Author
+
+Lahari
+
+Data Analytics Portfolio Project
+
